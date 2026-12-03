@@ -128,7 +128,7 @@
             "open_issues": 24,
             "owner": "Drewsif",
             "repo": "PiShrink",
-            "stars": 4151,
+            "stars": 4152,
             "topics": [
               "pi-image",
               "raspberry-pi",
@@ -151,8 +151,8 @@
             "id": 55947851,
             "language": "Shell",
             "license": "BSD-3-Clause",
-            "last_commit": "2026-12-02T05:28:49Z",
-            "open_issues": 164,
+            "last_commit": "2026-12-03T08:02:22Z",
+            "open_issues": 162,
             "owner": "RPi-Distro",
             "repo": "pi-gen",
             "stars": 3297,
@@ -218,7 +218,7 @@
             "open_issues": 47,
             "owner": "sonic-pi-net",
             "repo": "sonic-pi",
-            "stars": 12308,
+            "stars": 12309,
             "topics": [
               "art",
               "audio",
@@ -251,7 +251,7 @@
             "open_issues": 5,
             "owner": "evancohen",
             "repo": "smart-mirror",
-            "stars": 2822,
+            "stars": 2821,
             "topics": [
               "diy",
               "home-automation",
@@ -483,7 +483,7 @@
     }
   ],
   "metadata": {
-    "last_updated": "2026-12-02T06:01:51.722Z",
+    "last_updated": "2026-12-03T10:31:47.584Z",
     "original_repository_info": {
       "archived": false,
       "description": "树莓派(Raspberry Pi )资源大全中文版 , 包括工具、项目、镜像、资源等",
